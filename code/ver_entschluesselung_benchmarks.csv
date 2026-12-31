@@ -1,9 +1,0 @@
-Algorithmus;Operation;Durchschnittliche_Zeit_ns
-Caesar;Encrypt;3000
-Caesar;Decrypt;643
-Vigenére;Encrypt;4543
-Vigenére;Decrypt;8001
-AES-CBC;Encrypt;32986
-AES-CBC;Decrypt;10974
-RSA-2048;Encrypt;194336
-RSA-2048;Decrypt;7624250
